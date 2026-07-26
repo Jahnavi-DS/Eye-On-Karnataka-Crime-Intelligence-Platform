@@ -1,40 +1,20 @@
-🚔 EYEON – Smarter Eyes. Safer Cities.
-Overview
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-EYEON is an AI-powered Crime Intelligence Platform designed for the Karnataka State Police. It helps law enforcement agencies analyze crime patterns, identify repeat offenders, visualize hotspots, and generate AI-assisted investigation insights.
+# Run and deploy your AI Studio app
 
-Features
-📊 Interactive Crime Dashboard
-🗺️ Live Crime Hotspot Visualization
-👮 Repeat Offender Watchlist
-🤖 AI Investigation Copilot (Google Gemini)
-📄 AI Case Summary Generator
-📈 Predictive Patrol Allocation
-🔍 Crime Timeline Analysis
-📑 Intelligence PDF Report Generation
-🌙 Dark/Light Theme Support
-Tech Stack
-Frontend
-React
-TypeScript
-Vite
-Tailwind CSS
-Backend
-Express.js
-Node.js
-AI
-Google Gemini API
-Deployment
-Zoho Catalyst AppSail
-Installation
-npm install
-npm run build
-node dist/server.cjs
-Environment Variables
+This contains everything you need to run your app locally.
 
-Create a .env file:
+View your app in AI Studio: https://ai.studio/apps/61ce7f60-74f0-41e8-8800-7b0de2c8a758
 
-GEMINI_API_KEY=YOUR_API_KEY
-Team
+## Run Locally
 
-Developed for the Karnataka State Police Datathon.
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

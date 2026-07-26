@@ -1,0 +1,6 @@
+{
+  "name": "SENTINEL — Karnataka Crime Intelligence Platform",
+  "description": "AI-powered Predictive Crime Intelligence & Investigation Platform with explainable risk scoring, detective relationship graph, patrol recommendation simulator, live intelligence feed, and Ask CrimeAI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
